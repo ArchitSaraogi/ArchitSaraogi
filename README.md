@@ -17,4 +17,5 @@
 ### Contact Me
 
 - [GitHub](https://github.com/ArchitSaraogi)
+- Email: architkush1000@gmail.com
 - Matrix: `@architsaraogi:matrix.org`
