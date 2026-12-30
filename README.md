@@ -9,9 +9,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
-- 🔭 Exploring contributions to KDE, including digiKam and KDE Games
+
 - ⚡ Learning SIMD programming with Google Highway
-- 🧠 Curious about compiler research and CERN-HSF projects
+- 🧠 Curious about compiler research 
 
 <p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark" alt="GitHub statistics" />
