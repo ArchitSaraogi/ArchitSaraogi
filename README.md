@@ -20,6 +20,5 @@
 
 ### Contact Me
 
-- [GitHub](https://github.com/YOUR_USERNAME)
-- [KDE Invent](https://invent.kde.org/YOUR_KDE_USERNAME)
-- Matrix: `@YOUR_MATRIX_ID:kde.org`
+- [GitHub](https://github.com/ArchitSaraogi)
+- Matrix: `@architsaraogi:matrix.org`
