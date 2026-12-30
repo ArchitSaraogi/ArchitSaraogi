@@ -11,8 +11,8 @@
 
 
 - ⚡ Learning SIMD programming with Google Highway
-- 🧠 Curious about compiler research 
-
+- 🧠 Curious about systems programming
+  
 
 ### Contact Me
 
